@@ -1,0 +1,14 @@
+
+.list-container strong{
+  font-size: 2.0rem;
+  font-family: 'Roboto';
+  font-weight: 600;
+  color: #539bf5;
+}
+.list-container p{
+    margin-top: 1rem;
+  font-size: 1.0rem;
+  font-family: 'Roboto';
+  font-weight: 600;
+  color: #999999;
+}
